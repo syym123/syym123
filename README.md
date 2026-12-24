@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="syym123 Aurora Glass Banner" src="./assets/banner-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2" />
+    <img alt="syym123 Aurora Glass Banner" src="./assets/banner-dark.svg?v=2" width="100%" />
   </picture>
 </div>
 
@@ -50,9 +50,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=syym123&bg_color=0b1020&color=a5b4fc&line=818cf8&point=38bdf8&area=true&area_color=6366f1&hide_border=true&custom_title=Contribution%20Wave" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=syym123&bg_color=f8faff&color=334155&line=4f46e5&point=0284c7&area=true&area_color=818cf8&hide_border=true&custom_title=Contribution%20Wave" />
-    <img alt="Contribution Wave Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=syym123&bg_color=0b1020&color=a5b4fc&line=818cf8&point=38bdf8&area=true&area_color=6366f1&hide_border=true&custom_title=Contribution%20Wave" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=syym123&hide_border=true&background=0B1020&stroke=312E81&ring=818CF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=A5B4FC&sideLabels=CBD5E1&dates=94A3B8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=syym123&hide_border=true&background=F8FAFF&stroke=C7D2FE&ring=4F46E5&fire=0284C7&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=4F46E5&sideLabels=334155&dates=64748B" />
+    <img alt="GitHub Streak Stats" src="https://streak-stats.demolab.com?user=syym123&hide_border=true&background=0B1020&stroke=312E81&ring=818CF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=A5B4FC&sideLabels=CBD5E1&dates=94A3B8" />
   </picture>
 </div>
 
