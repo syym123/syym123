@@ -2,72 +2,40 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="syym123 Profile Banner" src="./assets/banner-dark.svg" width="100%" />
+    <img alt="syym123 Aurora Glass Banner" src="./assets/banner-dark.svg" width="100%" />
   </picture>
 </div>
 
 <br />
 
-<p align="center">
-  Exploring software engineering, automation workflows, and practical developer tools.<br />
-  <sub>Currently building new projects &amp; documenting what I learn along the way.</sub>
-</p>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=3200&pause=1200&color=818CF8&center=true&vCenter=true&width=640&lines=Building+automation+workflows+with+Python;Exploring+clean+architecture+%26+developer+tools;Shipping+new+ideas+%E2%80%94+one+commit+at+a+time" alt="Typing Subtitle" />
+</div>
 
 <br />
 
-### Selected Projects
+<div align="center">
+  <a href="https://github.com/syym123/RPAFlowTool">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
+      <img alt="Focus and Projects Bento Grid" src="./assets/bento-dark.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
-<!-- 后续新增项目时，直接修改右侧占位卡片或取消下方第二行注释，即可扩展为 2x2 展示网格 -->
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/syym123/RPAFlowTool">
-        <strong>01 · RPAFlowTool</strong>
-      </a>
-      &nbsp;<sub><code>Featured</code></sub>
-      <br /><br />
-      Automation workflow tooling built with Python.
-      <br /><br />
-      <sub><code>Python</code> &nbsp; <code>RPA</code> &nbsp; <code>Automation</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>02 · Next Project</strong>
-      &nbsp;<sub><code>In Progress</code></sub>
-      <br /><br />
-      New build in the works — reserved for upcoming projects.
-      <br /><br />
-      <sub><code>Coming Soon</code></sub>
-    </td>
-  </tr>
-  <!-- 后续项目增多时，取消以下注释即可扩展为 4 个项目卡片：
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/syym123/project-3">
-        <strong>03 · Project Name</strong>
-      </a>
-      <br /><br />
-      Brief description of the project and its key highlight.
-      <br /><br />
-      <sub><code>Tech 1</code> &nbsp; <code>Tech 2</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/syym123/project-4">
-        <strong>04 · Project Name</strong>
-      </a>
-      <br /><br />
-      Brief description of the project and its key highlight.
-      <br /><br />
-      <sub><code>Tech 1</code> &nbsp; <code>Tech 2</code></sub>
-    </td>
-  </tr>
-  -->
-</table>
+<p align="center">
+  <sub>
+    <a href="https://github.com/syym123/RPAFlowTool">Explore RPAFlowTool &rarr;</a>
+    &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+    <a href="https://github.com/syym123?tab=repositories">All Repositories &rarr;</a>
+  </sub>
+</p>
 
 <br />
 
 ### Stack &amp; Tools
 
-<!-- 修改 ?i= 后面的图标列表即可自由增删技术栈，完整列表见 https://skillicons.dev -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,git,github,vscode,linux,docker&theme=dark&perline=6" />
@@ -78,9 +46,18 @@
 
 <br />
 
-### Activity
+### Activity &amp; Pulse
 
-<!-- 由 .github/workflows/snake.yml 每日自动生成，自动适配 GitHub 深浅色模式 -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=syym123&bg_color=0b1020&color=a5b4fc&line=818cf8&point=38bdf8&area=true&area_color=6366f1&hide_border=true&custom_title=Contribution%20Wave" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=syym123&bg_color=f8faff&color=334155&line=4f46e5&point=0284c7&area=true&area_color=818cf8&hide_border=true&custom_title=Contribution%20Wave" />
+    <img alt="Contribution Wave Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=syym123&bg_color=0b1020&color=a5b4fc&line=818cf8&point=38bdf8&area=true&area_color=6366f1&hide_border=true&custom_title=Contribution%20Wave" width="100%" />
+  </picture>
+</div>
+
+<br />
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syym123/syym123/output/github-snake-dark.svg" />
@@ -89,23 +66,8 @@
   </picture>
 </div>
 
-<!-- 可选：等提交记录更丰富后，取消下面注释即可显示与 Banner 同色系的精简统计卡片
 <br />
+
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=syym123&show_icons=true&hide_border=true&bg_color=00000000&title_color=38bdf8&icon_color=818cf8&text_color=94a3b8" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syym123&layout=compact&hide_border=true&bg_color=00000000&title_color=38bdf8&text_color=94a3b8" alt="Top Languages" />
+  <img src="./assets/footer-wave.svg" width="100%" alt="Aurora Wave Footer" />
 </div>
--->
-
-<br />
-
-<!-- 需要补充个人网站、LinkedIn 或邮箱时，取消对应行注释即可 -->
-<p align="center">
-  <a href="https://github.com/syym123?tab=repositories">Repositories</a>
-  <!--
-  &nbsp;&middot;&nbsp;
-  <a href="https://your-website.com">Website</a>
-  &nbsp;&middot;&nbsp;
-  <a href="mailto:your-email@example.com">Email</a>
-  -->
-</p>
