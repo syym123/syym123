@@ -1,0 +1,67 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#F1F5FD"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <radialGradient id="orbLight1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 70) rotate(135) scale(380 280)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbLight2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 290) rotate(25) scale(340 220)">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLineLight" x1="72" y1="0" x2="290" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="cardStrokeLight" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#A5B4FC" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#99F6E4" stop-opacity="0.8"/>
+    </linearGradient>
+    <pattern id="dotGridLight" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748B" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="clipCanvasLight">
+      <rect width="1200" height="320" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clipCanvasLight)">
+    <rect width="1200" height="320" fill="url(#bgLight)"/>
+    <rect width="1200" height="320" fill="url(#dotGridLight)"/>
+    <rect width="1200" height="320" fill="url(#orbLight1)"/>
+    <rect width="1200" height="320" fill="url(#orbLight2)"/>
+    <g opacity="0.72">
+      <circle cx="980" cy="160" r="118" stroke="#6366F1" stroke-opacity="0.18" stroke-width="1"/>
+      <circle cx="980" cy="160" r="82" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="980" cy="160" r="46" fill="#FFFFFF" fill-opacity="0.78" stroke="#0D9488" stroke-opacity="0.35" stroke-width="1.2"/>
+      <path d="M966 154L958 160L966 166" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M994 154L1002 160L994 166" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M984 148L976 172" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="1078" cy="96" r="4" fill="#0284C7" fill-opacity="0.65"/>
+      <circle cx="888" cy="232" r="3" fill="#0D9488" fill-opacity="0.65"/>
+      <circle cx="1064" cy="242" r="2.5" fill="#4F46E5" fill-opacity="0.65"/>
+    </g>
+    <rect x="72" y="56" width="114" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="90" cy="70" r="4" fill="#0D9488"/>
+    <text x="103" y="74.5" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.4">@syym123</text>
+    <text x="72" y="150" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.2">Hi, I'm syym123</text>
+    <rect x="72" y="170" width="92" height="3.5" rx="1.75" fill="url(#accentLineLight)"/>
+    <text x="72" y="208" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Building automation tools, exploring software craft, and shipping new ideas.</text>
+    <g transform="translate(72, 236)">
+      <rect x="0" y="0" width="92" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="46" y="19.5" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Python</text>
+      <rect x="104" y="0" width="114" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="161" y="19.5" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Automation</text>
+      <rect x="230" y="0" width="156" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.85" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="308" y="19.5" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Building &amp; Learning</text>
+    </g>
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.25" stroke="url(#cardStrokeLight)" stroke-width="1.5"/>
+  </g>
+</svg>
