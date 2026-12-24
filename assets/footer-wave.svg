@@ -1,0 +1,29 @@
+<svg width="1200" height="110" viewBox="0 0 1200 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes waveShift1 { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(-28px); } }
+    @keyframes waveShift2 { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(24px); } }
+    .w1 { animation: waveShift1 8s ease-in-out infinite; }
+    .w2 { animation: waveShift2 10s ease-in-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="wf1" x1="0" y1="0" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#312E81" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="wf2" x1="0" y1="0" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.48"/>
+    </linearGradient>
+    <clipPath id="clipW"><rect width="1200" height="110" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clipW)">
+    <g class="w2">
+      <path d="M-40 52 C 180 12, 380 86, 620 44 C 860 2, 1040 76, 1260 36 L 1260 120 L -40 120 Z" fill="url(#wf2)"/>
+    </g>
+    <g class="w1">
+      <path d="M-40 66 C 210 26, 440 96, 680 54 C 920 12, 1080 82, 1260 48 L 1260 120 L -40 120 Z" fill="url(#wf1)"/>
+    </g>
+  </g>
+</svg>
