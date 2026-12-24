@@ -1,67 +1,93 @@
-<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes floatA { 0%,100% { transform: translate(0px, 0px); } 50% { transform: translate(-18px, 14px); } }
+    @keyframes floatB { 0%,100% { transform: translate(0px, 0px); } 50% { transform: translate(20px, -12px); } }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes bar1 { 0%,100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+    @keyframes bar2 { 0%,100% { transform: scaleY(0.9); } 50% { transform: scaleY(0.35); } }
+    @keyframes bar3 { 0%,100% { transform: scaleY(0.6); } 50% { transform: scaleY(1); } }
+    .orbA { animation: floatA 9s ease-in-out infinite; }
+    .orbB { animation: floatB 11s ease-in-out infinite; }
+    .dotPulse { animation: pulse 2.4s ease-in-out infinite; }
+    .eq1 { transform-origin: 856px 258px; animation: bar1 1.8s ease-in-out infinite; }
+    .eq2 { transform-origin: 868px 258px; animation: bar2 1.5s ease-in-out infinite; }
+    .eq3 { transform-origin: 880px 258px; animation: bar3 2.1s ease-in-out infinite; }
+    .eq4 { transform-origin: 892px 258px; animation: bar1 1.7s ease-in-out infinite 0.3s; }
+    .eq5 { transform-origin: 904px 258px; animation: bar2 1.9s ease-in-out infinite 0.2s; }
+  </style>
   <defs>
-    <linearGradient id="bgDark" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1020"/>
-      <stop offset="55%" stop-color="#111936"/>
-      <stop offset="100%" stop-color="#0D172A"/>
+    <linearGradient id="bgD" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#111536"/>
+      <stop offset="100%" stop-color="#0B132B"/>
     </linearGradient>
-    <radialGradient id="orb1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 70) rotate(135) scale(380 280)">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.42"/>
-      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#0B1020" stop-opacity="0"/>
+    <radialGradient id="aurora1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(940 70) rotate(135) scale(440 310)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.52"/>
+      <stop offset="48%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070B19" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="orb2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 290) rotate(25) scale(340 220)">
-      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.26"/>
-      <stop offset="70%" stop-color="#0EA5E9" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0B1020" stop-opacity="0"/>
+    <radialGradient id="aurora2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 310) rotate(20) scale(420 260)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070B19" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accentLine" x1="72" y1="0" x2="290" y2="0" gradientUnits="userSpaceOnUse">
+    <radialGradient id="aurora3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 30) rotate(90) scale(220 320)">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070B19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="barGrad" x1="72" y1="0" x2="210" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38BDF8"/>
       <stop offset="50%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#C084FC"/>
     </linearGradient>
-    <linearGradient id="cardStroke" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.24"/>
+    <linearGradient id="rimD" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.4"/>
     </linearGradient>
-    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.16"/>
+    <linearGradient id="glassD" x1="820" y1="54" x2="1136" y2="286" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.56"/>
+    </linearGradient>
+    <pattern id="gridD" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#A5B4FC" fill-opacity="0.16"/>
     </pattern>
-    <clipPath id="clipCanvas">
-      <rect width="1200" height="320" rx="20"/>
-    </clipPath>
+    <clipPath id="clipD"><rect width="1200" height="340" rx="22"/></clipPath>
   </defs>
-  <g clip-path="url(#clipCanvas)">
-    <rect width="1200" height="320" fill="url(#bgDark)"/>
-    <rect width="1200" height="320" fill="url(#dotGrid)"/>
-    <rect width="1200" height="320" fill="url(#orb1)"/>
-    <rect width="1200" height="320" fill="url(#orb2)"/>
-    <g opacity="0.55">
-      <circle cx="980" cy="160" r="118" stroke="#818CF8" stroke-opacity="0.22" stroke-width="1"/>
-      <circle cx="980" cy="160" r="82" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 6"/>
-      <circle cx="980" cy="160" r="46" fill="#1E293B" fill-opacity="0.45" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1.2"/>
-      <path d="M966 154L958 160L966 166" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M994 154L1002 160L994 166" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M984 148L976 172" stroke="#A5B4FC" stroke-width="2" stroke-linecap="round"/>
-      <circle cx="1078" cy="96" r="4" fill="#38BDF8" fill-opacity="0.8"/>
-      <circle cx="888" cy="232" r="3" fill="#2DD4BF" fill-opacity="0.75"/>
-      <circle cx="1064" cy="242" r="2.5" fill="#818CF8" fill-opacity="0.8"/>
+  <g clip-path="url(#clipD)">
+    <rect width="1200" height="340" fill="url(#bgD)"/>
+    <rect width="1200" height="340" fill="url(#gridD)"/>
+    <g class="orbA"><rect width="1200" height="340" fill="url(#aurora1)"/></g>
+    <g class="orbB"><rect width="1200" height="340" fill="url(#aurora2)"/></g>
+    <rect width="1200" height="340" fill="url(#aurora3)"/>
+    <rect x="72" y="52" width="126" height="30" rx="15" fill="#1E1B4B" fill-opacity="0.78" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="91" cy="67" r="4.2" fill="#38BDF8" class="dotPulse"/>
+    <text x="105" y="71.5" fill="#E0E7FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.3">@syym123</text>
+    <text x="72" y="152" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.4">Hi, I'm syym123</text>
+    <rect x="72" y="172" width="128" height="4" rx="2" fill="url(#barGrad)"/>
+    <text x="72" y="214" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400">Crafting automation tools, exploring software design &amp; building what's next.</text>
+    <g transform="translate(72, 248)">
+      <rect x="0" y="0" width="96" height="32" rx="16" fill="#1E293B" fill-opacity="0.68" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="48" y="20.5" text-anchor="middle" fill="#E0E7FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Python</text>
+      <rect x="108" y="0" width="120" height="32" rx="16" fill="#1E293B" fill-opacity="0.68" stroke="#A855F7" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="168" y="20.5" text-anchor="middle" fill="#F3E8FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Automation</text>
+      <rect x="240" y="0" width="144" height="32" rx="16" fill="#1E293B" fill-opacity="0.68" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="312" y="20.5" text-anchor="middle" fill="#E0F2FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Creative Craft</text>
     </g>
-    <rect x="72" y="56" width="114" height="28" rx="14" fill="#1E293B" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
-    <circle cx="90" cy="70" r="4" fill="#2DD4BF"/>
-    <text x="103" y="74.5" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.4">@syym123</text>
-    <text x="72" y="150" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.2">Hi, I'm syym123</text>
-    <rect x="72" y="170" width="92" height="3.5" rx="1.75" fill="url(#accentLine)"/>
-    <text x="72" y="208" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Building automation tools, exploring software craft, and shipping new ideas.</text>
-    <g transform="translate(72, 236)">
-      <rect x="0" y="0" width="92" height="30" rx="15" fill="#0F172A" fill-opacity="0.72" stroke="#475569" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="46" y="19.5" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Python</text>
-      <rect x="104" y="0" width="114" height="30" rx="15" fill="#0F172A" fill-opacity="0.72" stroke="#475569" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="161" y="19.5" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Automation</text>
-      <rect x="230" y="0" width="156" height="30" rx="15" fill="#0F172A" fill-opacity="0.72" stroke="#475569" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="308" y="19.5" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Building &amp; Learning</text>
-    </g>
-    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.25" stroke="url(#cardStroke)" stroke-width="1.5"/>
+    <rect x="820" y="54" width="316" height="232" rx="18" fill="url(#glassD)" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1.2"/>
+    <circle cx="848" cy="82" r="4" fill="#38BDF8" class="dotPulse"/>
+    <text x="862" y="86.5" fill="#A5B4FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">WORKSPACE // LIVE</text>
+    <line x1="844" y1="104" x2="1112" y2="104" stroke="#6366F1" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="844" y="132" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">PRIMARY STACK</text>
+    <text x="844" y="153" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">Python · RPA &amp; Scripting</text>
+    <text x="844" y="186" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">CURRENT MODE</text>
+    <text x="844" y="207" fill="#E0E7FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">Building &amp; Exploring</text>
+    <rect x="852" y="236" width="6" height="22" rx="3" fill="#38BDF8" class="eq1"/>
+    <rect x="864" y="236" width="6" height="22" rx="3" fill="#818CF8" class="eq2"/>
+    <rect x="876" y="236" width="6" height="22" rx="3" fill="#A855F7" class="eq3"/>
+    <rect x="888" y="236" width="6" height="22" rx="3" fill="#818CF8" class="eq4"/>
+    <rect x="900" y="236" width="6" height="22" rx="3" fill="#38BDF8" class="eq5"/>
+    <text x="922" y="253" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Aurora Glass · Adaptive</text>
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="21.25" stroke="url(#rimD)" stroke-width="1.5"/>
   </g>
 </svg>
