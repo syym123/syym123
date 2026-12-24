@@ -1,0 +1,79 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes pulseDot { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .pDot { animation: pulseDot 2.5s ease-in-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="cLeftD" x1="0" y1="0" x2="540" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1226"/>
+      <stop offset="100%" stop-color="#131936"/>
+    </linearGradient>
+    <linearGradient id="cTopD" x1="564" y1="0" x2="1200" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121738"/>
+      <stop offset="100%" stop-color="#0E1A32"/>
+    </linearGradient>
+    <linearGradient id="cBotD" x1="564" y1="192" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1122"/>
+      <stop offset="100%" stop-color="#151430"/>
+    </linearGradient>
+    <linearGradient id="progD" x1="600" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <radialGradient id="glowLeftD" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(460 50) rotate(135) scale(260 200)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0D1226" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTopD" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1120 30) rotate(140) scale(240 160)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#121738" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cl1"><rect x="0" y="0" width="540" height="360" rx="20"/></clipPath>
+    <clipPath id="cl2"><rect x="564" y="0" width="636" height="168" rx="20"/></clipPath>
+    <clipPath id="cl3"><rect x="564" y="192" width="636" height="168" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#cl1)">
+    <rect x="0" y="0" width="540" height="360" rx="20" fill="url(#cLeftD)"/>
+    <rect x="0" y="0" width="540" height="360" fill="url(#glowLeftD)"/>
+    <text x="34" y="42" fill="#818CF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.5">NOW &amp; EXPLORING</text>
+    <text x="34" y="78" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">Focus &amp; Craft</text>
+    <rect x="34" y="106" width="472" height="64" rx="12" fill="#1E293B" fill-opacity="0.52" stroke="#6366F1" stroke-opacity="0.24" stroke-width="1"/>
+    <text x="54" y="132" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">01 · Automation &amp; RPA</text>
+    <text x="54" y="154" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Building clean, practical workflow tooling in Python.</text>
+    <rect x="34" y="184" width="472" height="64" rx="12" fill="#1E293B" fill-opacity="0.52" stroke="#8B5CF6" stroke-opacity="0.24" stroke-width="1"/>
+    <text x="54" y="210" fill="#A5B4FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">02 · Developer Experience</text>
+    <text x="54" y="232" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Care about readable architecture &amp; thoughtful visuals.</text>
+    <rect x="34" y="262" width="472" height="64" rx="12" fill="#1E293B" fill-opacity="0.52" stroke="#C084FC" stroke-opacity="0.24" stroke-width="1"/>
+    <text x="54" y="288" fill="#D8B4FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">03 · Upcoming Builds</text>
+    <text x="54" y="310" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Prototyping new ideas to ship into this showcase.</text>
+    <rect x="0.75" y="0.75" width="538.5" height="358.5" rx="19.25" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#cl2)">
+    <rect x="564" y="0" width="636" height="168" rx="20" fill="url(#cTopD)"/>
+    <rect x="564" y="0" width="636" height="168" fill="url(#glowTopD)"/>
+    <circle cx="602" cy="36" r="4" fill="#38BDF8" class="pDot"/>
+    <text x="616" y="40.5" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">FEATURED PROJECT</text>
+    <rect x="1086" y="22" width="80" height="26" rx="13" fill="#1E1B4B" fill-opacity="0.85" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="1126" y="39" text-anchor="middle" fill="#E0E7FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Python</text>
+    <text x="598" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="700">01 · RPAFlowTool</text>
+    <text x="598" y="114" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">Automation workflow tooling built with Python.</text>
+    <rect x="598" y="130" width="66" height="22" rx="11" fill="#0F172A" fill-opacity="0.7" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="631" y="145" text-anchor="middle" fill="#BAE6FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">RPA</text>
+    <rect x="674" y="130" width="96" height="22" rx="11" fill="#0F172A" fill-opacity="0.7" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="722" y="145" text-anchor="middle" fill="#E0E7FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">Automation</text>
+    <rect x="564.75" y="0.75" width="634.5" height="166.5" rx="19.25" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#cl3)">
+    <rect x="564" y="192" width="636" height="168" rx="20" fill="url(#cBotD)"/>
+    <circle cx="602" cy="228" r="4" fill="#C084FC" class="pDot"/>
+    <text x="616" y="232.5" fill="#D8B4FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">RESERVED SLOT</text>
+    <rect x="1068" y="214" width="98" height="26" rx="13" fill="#2E1065" fill-opacity="0.75" stroke="#C084FC" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="1117" y="231" text-anchor="middle" fill="#F3E8FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">In Progress</text>
+    <text x="598" y="276" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" font-weight="700">02 · Next Project</text>
+    <text x="598" y="306" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">Space reserved for upcoming builds &amp; new experiments.</text>
+    <rect x="598" y="328" width="568" height="6" rx="3" fill="#1E293B"/>
+    <rect x="598" y="328" width="210" height="6" rx="3" fill="url(#progD)"/>
+    <rect x="564.75" y="192.75" width="634.5" height="166.5" rx="19.25" stroke="#A855F7" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="6 5"/>
+  </g>
+</svg>
